@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64" role="img" aria-label="Review mark">
+  <defs>
+    <linearGradient id="seal" x1="11" y1="6" x2="49" y2="56" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#a855f7"/>
+      <stop offset="1" stop-color="#3b82f6"/>
+    </linearGradient>
+  </defs>
+  <path fill="url(#seal)" d="M17 5H35C38 5 39.5 8 37.4 10.2L13.6 34C11.3 36.3 7 34.7 7 31.4V15C7 9.5 11.5 5 17 5ZM53 21.7C54.9 19.8 58 21.1 58 23.8V30C58 43 46 53.7 34.8 59C33 59.9 31 59.9 29.2 59C21.7 55.4 16 50.3 12.4 45.6C11 43.8 11.5 42.6 13 41.1L20.6 33.5C21.8 32.3 23.6 32.3 24.8 33.5L30.7 39.4C32 40.7 34 40.7 35.3 39.4Z"/>
+  <path fill="#a855f7" d="M49 1C50.5 8.7 52.3 10.5 60 12C52.3 13.5 50.5 15.3 49 23C47.5 15.3 45.7 13.5 38 12C45.7 10.5 47.5 8.7 49 1Z"/>
+</svg>
