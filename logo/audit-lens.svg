@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="640" height="256" viewBox="0 0 640 256" role="img" aria-labelledby="title">
+  <title id="title">Audit Lens — ipaShip and Gracias AI</title>
+  <defs>
+    <linearGradient id="glass" x2="1" y2="1">
+      <stop stop-color="#a855f7"/>
+      <stop offset="1" stop-color="#3b82f6"/>
+    </linearGradient>
+    <g id="mark">
+      <rect width="64" height="64" rx="17" fill="url(#glass)"/>
+      <path fill="#fff" fill-rule="evenodd" d="M32 8 53 16V29Q53 47 32 57Q11 47 11 29V16ZM32 16Q34 29 47 31Q34 33 32 47Q30 33 17 31Q30 29 32 16Z"/>
+    </g>
+  </defs>
+  <view id="icon" viewBox="32 32 64 64"/>
+  <view id="ipa-light" viewBox="0 0 320 128"/>
+  <view id="ipa-dark" viewBox="0 128 320 128"/>
+  <view id="gracias-light" viewBox="320 0 320 128"/>
+  <view id="gracias-dark" viewBox="320 128 320 128"/>
+  <path fill="#fff" d="M0 0H640V128H0Z"/>
+  <path fill="#101426" d="M0 128H640V256H0Z"/>
+  <g transform="translate(0 0)" fill="#101426" font-family="Arial, Liberation Sans, sans-serif" font-weight="700" letter-spacing="-1.5">
+    <use xlink:href="#mark" x="32" y="32"/>
+    <text x="112" y="78" font-size="42">ipaShip</text>
+    <use xlink:href="#mark" x="352" y="32"/>
+    <text x="432" y="77" font-size="36">Gracias AI</text>
+  </g>
+  <g transform="translate(0 128)" fill="#fff" font-family="Arial, Liberation Sans, sans-serif" font-weight="700" letter-spacing="-1.5">
+    <use xlink:href="#mark" x="32" y="32"/>
+    <text x="112" y="78" font-size="42">ipaShip</text>
+    <use xlink:href="#mark" x="352" y="32"/>
+    <text x="432" y="77" font-size="36">Gracias AI</text>
+  </g>
+</svg>
