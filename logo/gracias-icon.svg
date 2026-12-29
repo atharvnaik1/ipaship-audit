@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="64" height="64" viewBox="0 0 64 64" role="img" aria-label="Gracias AI">
+  <defs>
+    <linearGradient id="ink" x1="0" y1="0" x2="0.86" y2="1">
+      <stop stop-color="#a855f7"/><stop offset="1" stop-color="#3b82f6"/>
+    </linearGradient>
+  </defs>
+  <path fill="url(#ink)" d="M32 2 56 11Q59 12 59 16V27C59 44 47 55 32 62 17 55 5 44 5 27V16Q5 12 8 11Z"/>
+  <path fill="#fff" d="M33 14A17 17 0 1 0 49 30H31V36H41A11 11 0 1 1 33 20Z"/>
+  <path fill="#fff" d="M44 10Q45 17 53 19 45 20 44 28 42 20 35 19 42 17 44 10Z"/>
+</svg>
