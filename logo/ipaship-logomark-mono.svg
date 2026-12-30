@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64" role="img" aria-label="ipaShip logomark mono">
+  <defs>
+    <mask id="ipaCutMono">
+      <rect x="0" y="0" width="64" height="64" rx="16" fill="#ffffff"/>
+      <path d="M17 34 L27 44 L40 28" fill="none" stroke="#000000" stroke-width="9" stroke-linecap="round" stroke-linejoin="round"/>
+    </mask>
+  </defs>
+  <rect x="0" y="0" width="64" height="64" rx="16" fill="currentColor" mask="url(#ipaCutMono)"/>
+  <path d="M51 8.5 L53.1 11.9 L56.5 14 L53.1 16.1 L51 19.5 L48.9 16.1 L45.5 14 L48.9 11.9 Z" fill="currentColor"/>
+</svg>
