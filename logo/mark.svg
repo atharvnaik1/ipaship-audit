@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="96" height="96" role="img" aria-label="Sail and shield" viewBox="0 0 96 96">
+<title>Sail and shield</title>
+<defs>
+<linearGradient id="review-sail" gradientUnits="userSpaceOnUse" x1="10" y1="15" x2="90" y2="54">
+<stop offset="0" stop-color="#a855f7"/>
+<stop offset="0.5" stop-color="#7c4df8"/>
+<stop offset="1" stop-color="#466ff6"/>
+</linearGradient>
+<linearGradient id="review-keel" gradientUnits="userSpaceOnUse" x1="8" y1="58" x2="85" y2="73">
+<stop offset="0" stop-color="#593cef"/>
+<stop offset="0.5" stop-color="#5659ff"/>
+<stop offset="1" stop-color="#3b82f6"/>
+</linearGradient>
+</defs>
+<path d="M44 11.5V47.9C44 50.4 42.4 51.8 40 51.1L6 42.1V32.9C6 26.4 8 23.3 13.7 20.2L35.6 7.9C40.9 4.9 44 6.1 44 11.5Z" fill="url(#review-sail)"/>
+<path d="M52 24.3C52 22.8 52.9 22.1 54.2 22.6L80.4 31.3C86.9 33.4 89.7 36.3 90 42.1L56 51.1C53.6 51.8 52 50.4 52 47.9Z" fill="url(#review-sail)"/>
+<path d="M8.9 51.2L42.3 60.1Q48 61.6 53.7 60.1L87.1 51.2Q89.6 50.6 88.8 53.2C84.5 68.2 70.2 82.6 52.8 90.7Q48 93 43.2 90.7C25.8 82.6 11.5 68.2 7.2 53.2Q6.4 50.6 8.9 51.2Z" fill="url(#review-keel)"/>
+<circle fill="url(#review-sail)" cx="70.8" cy="11.8" r="8.15"/>
+</svg>
