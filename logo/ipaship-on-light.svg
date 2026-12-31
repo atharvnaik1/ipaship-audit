@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="289" height="64" role="img" aria-label="ipaShip" viewBox="0 0 289 64">
+<title>ipaShip</title>
+<g transform="translate(0 0) scale(0.6666666666666666)">
+<defs>
+<linearGradient id="ipaship-on-light-sail" gradientUnits="userSpaceOnUse" x1="10" y1="15" x2="90" y2="54">
+<stop offset="0" stop-color="#a855f7"/>
+<stop offset="0.5" stop-color="#7c4df8"/>
+<stop offset="1" stop-color="#466ff6"/>
+</linearGradient>
+<linearGradient id="ipaship-on-light-keel" gradientUnits="userSpaceOnUse" x1="8" y1="58" x2="85" y2="73">
+<stop offset="0" stop-color="#593cef"/>
+<stop offset="0.5" stop-color="#5659ff"/>
+<stop offset="1" stop-color="#3b82f6"/>
+</linearGradient>
+</defs>
+<path d="M44 11.5V47.9C44 50.4 42.4 51.8 40 51.1L6 42.1V32.9C6 26.4 8 23.3 13.7 20.2L35.6 7.9C40.9 4.9 44 6.1 44 11.5Z" fill="url(#ipaship-on-light-sail)"/>
+<path d="M52 24.3C52 22.8 52.9 22.1 54.2 22.6L80.4 31.3C86.9 33.4 89.7 36.3 90 42.1L56 51.1C53.6 51.8 52 50.4 52 47.9Z" fill="url(#ipaship-on-light-sail)"/>
+<path d="M8.9 51.2L42.3 60.1Q48 61.6 53.7 60.1L87.1 51.2Q89.6 50.6 88.8 53.2C84.5 68.2 70.2 82.6 52.8 90.7Q48 93 43.2 90.7C25.8 82.6 11.5 68.2 7.2 53.2Q6.4 50.6 8.9 51.2Z" fill="url(#ipaship-on-light-keel)"/>
+<circle fill="url(#ipaship-on-light-sail)" cx="70.8" cy="11.8" r="8.15"/>
+</g>
+<g transform="translate(75 0) scale(1)">
+<path fill="none" stroke="#13122a" stroke-width="6.5" stroke-linecap="round" stroke-linejoin="round" d="M0 21V46.8"/>
+<circle fill="#6541d9" cx="0" cy="10.25" r="4.05"/>
+</g>
+<g transform="translate(88.2 0) scale(1)">
+<path fill="none" stroke="#13122a" stroke-width="6.5" stroke-linecap="round" stroke-linejoin="round" d="M0 21V56.8M0 33.9C0 26 5.3 20.7 12.8 20.7C20.5 20.7 25.4 26.3 25.4 33.9C25.4 41.5 20.5 47.1 12.8 47.1C5.3 47.1 0 41.7 0 33.9Z"/>
+</g>
+<g transform="translate(125 0) scale(1)">
+<path fill="none" stroke="#13122a" stroke-width="6.5" stroke-linecap="round" stroke-linejoin="round" d="M25.4 21V46.8M25.4 33.9C25.4 26 20.1 20.7 12.6 20.7C4.9 20.7 0 26.3 0 33.9C0 41.5 4.9 47.1 12.6 47.1C20.1 47.1 25.4 41.7 25.4 33.9Z"/>
+</g>
+<g transform="translate(163 0) scale(1)">
+<path fill="none" stroke="#13122a" stroke-width="6.5" stroke-linecap="round" stroke-linejoin="round" d="M25.4 14.2C22.1 10.9 18 9.9 13.4 9.9C6.2 9.9 1.2 13.6 1.2 19.2C1.2 24 4.7 26.6 13.8 28.4C22.6 30.1 26.5 32.7 26.5 38C26.5 43.6 21.2 47.5 13.3 47.5C8.1 47.5 3.4 45.7 0 42.2"/>
+</g>
+<g transform="translate(201 0) scale(1)">
+<path fill="none" stroke="#13122a" stroke-width="6.5" stroke-linecap="round" stroke-linejoin="round" d="M0 9V46.8M0 32.6C0 25.8 4.8 20.7 11.8 20.7C18.4 20.7 22.1 24.6 22.1 31.7V46.8"/>
+</g>
+<g transform="translate(236.4 0) scale(1)">
+<path fill="none" stroke="#13122a" stroke-width="6.5" stroke-linecap="round" stroke-linejoin="round" d="M0 21V46.8"/>
+<circle fill="#13122a" cx="0" cy="10.25" r="4.05"/>
+</g>
+<g transform="translate(249.4 0) scale(1)">
+<path fill="none" stroke="#13122a" stroke-width="6.5" stroke-linecap="round" stroke-linejoin="round" d="M0 21V56.8M0 33.9C0 26 5.3 20.7 12.8 20.7C20.5 20.7 25.4 26.3 25.4 33.9C25.4 41.5 20.5 47.1 12.8 47.1C5.3 47.1 0 41.7 0 33.9Z"/>
+</g>
+</svg>

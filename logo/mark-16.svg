@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" role="img" aria-label="Sail and shield" viewBox="0 0 16 16">
+<title>Sail and shield</title>
+<defs>
+<linearGradient id="review-16-tip" gradientUnits="userSpaceOnUse" x1="1" y1="1" x2="15" y2="9">
+<stop offset="0" stop-color="#a855f7"/>
+<stop offset="0.5" stop-color="#7c4df8"/>
+<stop offset="1" stop-color="#466ff6"/>
+</linearGradient>
+<linearGradient id="review-16-bow" gradientUnits="userSpaceOnUse" x1="1" y1="10" x2="15" y2="12">
+<stop offset="0" stop-color="#593cef"/>
+<stop offset="0.5" stop-color="#5659ff"/>
+<stop offset="1" stop-color="#3b82f6"/>
+</linearGradient>
+</defs>
+<path d="M7 2V7.66Q7 8.37 6.36 8.21L1 6.8V5.46Q1 4.15 2.16 3.51L5.86 1.44Q7 .8 7 2Z" fill="url(#review-16-tip)"/>
+<path d="M9 4.44Q9 3.91 9.58 4.08L13.35 5.19Q14.87 5.6 15 6.8L9.64 8.21Q9 8.37 9 7.66Z" fill="url(#review-16-tip)"/>
+<path d="M1.88 8.85L7.02 10.19Q8 10.44 8.98 10.19L14.12 8.85Q14.88 8.66 14.58 9.45Q13.09 13.09 8.77 15.1Q8 15.45 7.23 15.1Q2.91 13.09 1.42 9.45Q1.12 8.66 1.88 8.85Z" fill="url(#review-16-bow)"/>
+<circle fill="url(#review-16-tip)" cx="12" cy="2" r="1.5"/>
+</svg>
