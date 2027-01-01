@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="442" height="96" viewBox="0 0 442 96" role="img" aria-label="Gracias AI">
+  <defs><linearGradient id="ink" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#a855f7"/><stop offset="1" stop-color="#3b82f6"/></linearGradient></defs>
+  <path fill="url(#ink)" d="M48 2C63 2 78 5 90 11V42C90 67 72 85 48 94C24 85 6 67 6 42V11C18 5 33 2 48 2Z"/>
+  <path fill="#fff" d="M14 20Q34 20 48 34Q62 20 82 20L77 31C84 55 64 61 57 59L48 72L39 59C32 61 12 55 19 31Z"/>
+  <path fill="#151530" d="M40 42A7.5 7.5 0 1 1 25 42A7.5 7.5 0 1 1 40 42ZM71 42A7.5 7.5 0 1 1 56 42A7.5 7.5 0 1 1 71 42ZM42 53L48 49L54 53L48 61Z"/>
+  <g fill="none" stroke="#151530" stroke-width="7" stroke-linecap="round" stroke-linejoin="round">
+    <path transform="translate(114 22)" d="M39 10C28 -2 4 4 4 25S28 52 40 40V27H27"/>
+    <path transform="translate(164 22)" d="M4 46V16M4 29Q6 14 20 16"/>
+    <path transform="translate(191 22)" d="M32 16V46M32 31A14 15 0 1 0 4 31A14 15 0 1 0 32 31"/>
+    <path transform="translate(232 22)" d="M28 20C20 11 4 17 4 31S20 51 28 42"/>
+    <path transform="translate(269 22)" d="M5 16V46M5 4V4.5"/>
+    <path transform="translate(283 22)" d="M32 16V46M32 31A14 15 0 1 0 4 31A14 15 0 1 0 32 31"/>
+    <path transform="translate(324 22)" d="M25 19C17 13 5 16 5 23S26 29 26 38S12 49 4 43"/>
+    <path transform="translate(374 22)" d="M3 46L21 5L39 46M9 33H33"/>
+    <path transform="translate(423 22)" d="M6 5V46"/>
+  </g>
+</svg>

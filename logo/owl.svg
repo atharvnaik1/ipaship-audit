@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="96" height="96" viewBox="0 0 96 96" role="img" aria-label="Owl shield">
+  <defs><linearGradient id="ink" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#a855f7"/><stop offset="1" stop-color="#3b82f6"/></linearGradient></defs>
+  <path fill="url(#ink)" d="M48 2C63 2 78 5 90 11V42C90 67 72 85 48 94C24 85 6 67 6 42V11C18 5 33 2 48 2Z"/>
+  <path fill="#fff" d="M14 20Q34 20 48 34Q62 20 82 20L77 31C84 55 64 61 57 59L48 72L39 59C32 61 12 55 19 31Z"/>
+  <path fill="#151530" d="M40 42A7.5 7.5 0 1 1 25 42A7.5 7.5 0 1 1 40 42ZM71 42A7.5 7.5 0 1 1 56 42A7.5 7.5 0 1 1 71 42ZM42 53L48 49L54 53L48 61Z"/>
+</svg>
